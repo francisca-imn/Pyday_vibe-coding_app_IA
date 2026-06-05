@@ -1,0 +1,6 @@
+{
+  "name": "Neon Synth Snake",
+  "description": "An interactive dark neon arcade experience combining a classic Snake game with a programmable, real-audio synthesizer playing retro tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
